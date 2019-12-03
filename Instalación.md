@@ -7,6 +7,6 @@
 
 # Creación del CooperationSimu ROS Workspace
 
-- `git clone` ese repo en una carpeta personal (por ejemplo, `CooperationSimu_ws/src`)
+- `git clone` ese repo en tu carpeta personal (`home`)
 - Compila con `catkin_make`
 - Añade `source /home/YOUR_USERNAME/CooperationSimu_ws/devel/setup.bash` a tu archivo `.bashrc`
