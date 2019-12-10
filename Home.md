@@ -1,3 +1,5 @@
-# Bienvenidos al Wiki ROSETTA-2019
+# Bienvenidos al Wiki CollaborativeUR3ROSETTA
 
 Ese wiki tiene como objetivo principal de explicar cómo funciona la simulación V-REP para la cooperación robot-robot.
+
+![](img/vrep_entorno.jpg)

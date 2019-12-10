@@ -3,23 +3,23 @@
 # [[Instalación]]
 
 
-# CooperationSimu demo
+# Demostración
 [[Ejecutar la demostración]]
 
 
 # Más detalles
 
-[[Navigation and mapping]]
+[[Maquina de estados (SMACH)]]
 
-[[Multicamera configuration]]
+[[Grasping]]
 
-[[State Machine]]
+[[Manipulación conjunta]]
 
-[[Pickup an object]]
-
-[[Assembly task]]
+[[Interfaz gráfica]]
 
 # Información adicional
 [[Documentación]]
+
+[[ROS Graphs]]
 
 [[Resolución de problemas]]

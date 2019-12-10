@@ -1,20 +1,17 @@
-# Manuals
-* Clearpath Ridgeback
-  * [Brochure](https://github.com/kth-ros-pkg/rplfloor7_manuals/blob/master/Clearpath%20Ridgeback/Ridgeback_Brochure_2016.pdf)
-  * [User manual](https://github.com/kth-ros-pkg/rplfloor7_manuals/blob/master/Clearpath%20Ridgeback/Ridgeback_UserManual_2016.pdf)
-  * [Datasheet](https://github.com/kth-ros-pkg/rplfloor7_manuals/blob/master/Clearpath%20Ridgeback/Ridgeback_DataSheet_2016.pdf)
-  * [Diagram](https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Clearpath%20Ridgeback/1432670910804712.png)
+# Documentos
+* Universal Robots
+  * [Folleto](https://www.universal-robots.com/es/centro-de-descargas/#/cb-series/ur3)
+  * [Especificaciones técnicas](https://www.universal-robots.com/es/centro-de-descargas/#/cb-series/ur3)
+  * [Modelización geométrica](https://www.universal-robots.com/how-tos-and-faqs/faq/ur-faq/parameters-for-calculations-of-kinematics-and-dynamics-45257/)
 
-* Rethink Robotics Baxter
-  * [User Manual](http://sdk.rethinkrobotics.com/wiki/Baxter_Setup)
+* CoppeliaRobotics
+  * [Manual V-REP](http://www.coppeliarobotics.com/helpFiles/index.html)
 
 
-# Other people work with Ridgeback
+# Otra gente trabajando con V-REP y manipulación conjunta
 
 ## Videos
 
-* Clearpath Robotics - [Ballroom Dancing with Baxter & Ridgeback Omnidirectional Platform](https://www.youtube.com/watch?v=Hj5o0CUvdhM)
-* University of Toronto STARS Lab - [A Robot Unboxing: The Thing](https://www.youtube.com/watch?v=l_MliB_B_UQ)
-* Clearpath Robotics - [Ridgeback with UR5: Omnidirectional Manipulation](https://www.youtube.com/watch?v=6OS8jtwoFCw)
-* Clearpath Robotics - [Autonomous mobile manipulation pick & place demo (ICRA 2017)](https://www.youtube.com/watch?v=QsHqn87HEX0)
-* Clearpath Robotics - [Ridgeback with UR5: Omnidirectional Manipulation](https://www.youtube.com/watch?v=6OS8jtwoFCw)
+* KUKA - [Multi-Robot Human Collaboration - Innovation Award 2017 Finalist Spotlight](https://www.youtube.com/watch?v=SdI6lrQUa8s)
+* CoppeliaRobotics - [Robotics Simulation V-REP](https://www.youtube.com/watch?v=xIYiKpd4v10)
+* Li Huang - [Universal Robot (UR5) Pick and Place Simulation in ROS-Gazebo](https://www.youtube.com/watch?v=Yj5DEocFa48)
