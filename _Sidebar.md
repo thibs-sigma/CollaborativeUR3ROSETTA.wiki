@@ -9,7 +9,13 @@
 
 # Más detalles
 
+[[Modificación del modelo]]
+
 [[Maquina de estados (SMACH)]]
+
+[[ROS Control]]
+
+[[Planificación de movimientos]]
 
 [[Grasping]]
 
